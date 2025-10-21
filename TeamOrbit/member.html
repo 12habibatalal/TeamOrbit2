@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Verification</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="verification-container">
+        <a href="index.html" class="back-button">← Back to Team</a>
+        
+        <div class="verification-header">
+            <h1 class="verification-title">Member ID Verification</h1>
+            <p class="verification-subtitle">This member is verified from the technical team of Medhat Talaat School</p>
+        </div>
+
+        <div class="member-details" id="memberDetails">
+            <div class="member-photo-large">
+                <img id="memberPhoto" src="" alt="Member Photo">
+            </div>
+            
+            <div class="member-info">
+                <div class="info-group">
+                    <label>Name:</label>
+                    <span id="memberName"></span>
+                </div>
+                
+                <div class="info-group">
+                    <label>Role:</label>
+                    <span id="memberRole"></span>
+                </div>
+                
+                <div class="info-group">
+                    <label>Age:</label>
+                    <span id="memberAge"></span>
+                </div>
+                
+                <div class="info-group skills-group">
+                    <label>Skills:</label>
+                    <div id="memberSkills" class="skills-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="member-details.js"></script>
+</body>
+</html>
